@@ -22,7 +22,7 @@ A complete port of 341 XScreenSaver visual effects to the **Adafruit ESP32-S3 Re
 
 - **Boot Button (GPIO 0):** Cycle to next effect
 - **GPIO 1 Button:** Toggle auto-cycling on/off
-- **GPIO 2 Button:** Previous effect
+- **GPIO 2 Button:** Previous effect (does not work)
 - **Auto-advance:** Effects change automatically every 30 seconds (when enabled)
 
 ## 📁 Project Structure
@@ -115,9 +115,8 @@ class GFXCompatibility {
 This approach allowed mechanical conversion of 341 effects with zero code changes to the effect algorithms.
 
 ## 📜 License
-
-This project ports existing XScreenSaver effects to modern embedded hardware. Original XScreenSaver code by Jamie Zawinski and contributors. Hardware adaptation and ESP32-S3 port by this project.
-
+With a specific NO porting to windows clause. 
+This project ports existing XScreenSaver effects to modern embedded hardware. Original XScreenSaver code by Jamie Zawinski and contributors. Hardware adaptation and ESP32-S3 port by this project. 
 ## 🙏 Acknowledgments
 
 - **XScreenSaver** - Original effect algorithms by Jamie Zawinski
